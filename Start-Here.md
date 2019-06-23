@@ -1,10 +1,10 @@
-# Getting Started
+## Getting Started
 
 1) [Learn the Tool](#Description)
 3) [Customize your Config](Examples)
 4) [Initiate Testing](#Initiate-Testing)
 
-# Description
+## Description
 
 Validate-DCB v2.1 is a PowerShell-based unit test tool that allows you to:
 
